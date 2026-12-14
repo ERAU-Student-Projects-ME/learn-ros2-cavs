@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'set_speed_node = driver_set_speed.set_speed_node:main'
         ],
     },
 )
