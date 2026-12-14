@@ -9,11 +9,11 @@ import pytest
 from driver_set_speed.manager import SetSpeedManager
 
 @pytest.fixture
-def speed_setpoint():
+def set_speed_manager():
     return SetSpeedManager()
 
-def test_initial_speed(speed_setpoint):
-    return speed_setpoint.get_speed() == 0
+def test_initial_speed(set_speed_manager):
+    return set_speed_manager.get_speed() == 0
 ```
 
 > **Note:** The name of the fixture function determines the name of the passed input to the test.
@@ -26,7 +26,7 @@ import pytest
 from driver_set_speed.manager import SetSpeedManager
 
 @pytest.fixture
-def speed_setpoint():
+def set_speed_manager():
     return SetSpeedManager()
 
 @pytest.mark.parametrize(
@@ -39,9 +39,9 @@ def speed_setpoint():
         pytest.param(70, 65, id='above-maximum'),
     ],
 )
-def test_speed_setting(speed_setpoint, speed, expected):
-    speed_setpoint.set_speed(speed)
-    assert speed_setpoint.get_speed() == expected
+def test_speed_setting(set_speed_manager, speed, expected):
+    set_speed_manager.update_speed(speed)
+    assert set_speed_manager.get_speed() == expected
 ```
 
 >**Note:** When selecting test parameters, think about where your code might behave differently, such as at minimums, maximums, and unusual inputs.

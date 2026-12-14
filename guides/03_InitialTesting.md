@@ -25,8 +25,8 @@ Next, you'll want to create a new file to test your module. Put this in the `<pa
 from driver_set_speed.manager import SetSpeedManager
 
 def test_initial_set_speed():
-    SSM = SetSpeedManager()
-    assert SSM.get_speed() == 0
+    set_speed_manager = SetSpeedManager()
+    assert set_speed_manager.get_speed() == 0
 ```
 
 The assert statement above verifies that a newly created `SetSpeedManager` starts with a speed of 0. The test passes if the expression after assert evaluates to True.
@@ -61,9 +61,9 @@ If all tests pass, you'll see a summary indicating they completed successfully. 
 
 ## Writing More Tests
 
-Continue adding tests as you implement the requirements. Each requirement should have one or more tests that verify the expected behavior of your code.
+Continue adding tests as you implement the requirements. **Each requirement should have one or more tests** that verify the expected behavior of your code.
 
-When you make changes to your code, you'll need to **rebuild your workspace** before running the tests again:
+Remember that when you make changes to your code, you'll need to *rebuild your workspace* before running the tests again:
 
 ```bash
 colcon build
