@@ -1,9 +1,9 @@
 # Initial Software
-To start writing the code for the Set-Speed Manager, you need to create a new python file under `/driver_set_speed/driver_set_speed/`. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
-
-We'll be using the concepts of [Object Oriented Programming](https://www.geeksforgeeks.org/python/python-oops-concepts/) (OOP) to create an object that contains all the functionality of our Set-Speed Manager. In short, that means defining a class with all the necessary attributes and methods.
+We'll be using the concepts of [Object Oriented Programming](https://www.geeksforgeeks.org/python/python-oops-concepts/) (OOP) to create an "object" that contains all the functionality of our Set-Speed Manager. In short, that means defining a class with all the necessary attributes (internal variables) and methods (internal functions).
 
 > **Note:** OOP also contains concepts such as *inheritance* and *polymorphism*. These are used for modeling more complex hierarchies of classes, which isn't super relevant here.
+
+To start, create a new python file named `manager.py` in the `/driver_set_speed/driver_set_speed/` folder to contain your class. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
 
 ## Python Class Usage Example
 Below is an example of an incomplete `SetSpeedManager` class. It initializes the set speed at 0 meters per second and provides a public method for retrieving the set speed.

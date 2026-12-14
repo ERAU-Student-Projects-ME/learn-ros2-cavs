@@ -5,8 +5,8 @@ Often, the first few lines of a test are dedicated to repeated "setup" that is u
 In our case, an efficient fixture to make would be one that provides us a fresh instance of the `SetSpeedManager`.
 
 ```python
-import pytest
 from driver_set_speed.manager import SetSpeedManager
+import pytest
 
 @pytest.fixture
 def set_speed_manager():
@@ -22,8 +22,8 @@ def test_initial_speed(set_speed_manager):
 When multiple tests differ only in their inputs or expected results, they can be combined  into a [parameterized](https://docs.pytest.org/en/stable/how-to/parametrize.html#parametrize) test. This keeps the test logic in one place while still verifying multiple scenarios.
 
 ```python
-import pytest
 from driver_set_speed.manager import SetSpeedManager
+import pytest
 
 @pytest.fixture
 def set_speed_manager():
