@@ -6,10 +6,10 @@ To create a package for python based code, use the following command
 
 ```bash
 cd /workspaces/learn-ros2-cavs 
-ros2 pkg create set_speed_manager --build-type ament_python --dependencies rclpy
+ros2 pkg create driver_set_speed --build-type ament_python --dependencies rclpy
 ```
 
-A new directory should appear in your workspace with the name `set_speed_manager`. This directory is an empty template to fill with your code. Commit this to your feature branch.
+A new directory should appear in your workspace with the name `driver_set_speed`. This directory is an empty template to fill with your code. Commit this to your feature branch.
 
 ```bash
 git add .
@@ -41,9 +41,9 @@ colcon build
 ```
 
 You should see an output like:
-> Starting >>> set_speed_manager
+> Starting >>> driver_set_speed
 >
-> Finished <<< set_speed_manager [3.91s]          
+> Finished <<< driver_set_speed [3.91s]          
 > 
 > Summary: 1 package finished [4.88s]
 

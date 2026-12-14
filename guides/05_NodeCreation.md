@@ -7,7 +7,7 @@ A simple node can be created by inheriting from the `rclpy.node.Node` class:
 ```python
 import rclpy
 from rclpy.node import Node
-from set_speed_manager.manager import SetSpeedManager
+from driver_set_speed.manager import SetSpeedManager
 
 class SetSpeedNode(Node):
     def __init__(self):
@@ -35,7 +35,7 @@ Finally, add an entry point to `setup.py` by updating the following:
 ```python
 entry_points={
     'console_scripts': [
-        'set_speed_node = set_speed_manager.set_speed_node:main'
+        'set_speed_node = driver_set_speed.set_speed_node:main'
     ],
 },
 ```
@@ -51,7 +51,7 @@ source install/setup.bash
 Then, you can run your node using the following command:
 
 ```bash
-ros2 run set_speed_manager set_speed_node
+ros2 run driver_set_speed set_speed_node
 ```
 
 The command will be blocking until you press `ctrl+c` in the terminal. You should also see the logger message:
