@@ -1,5 +1,5 @@
 # Initial Software
-To start writing the code for the Set-Speed Manager, you need to create a new python file under `/set_speed_manager/set_speed_manager/`. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
+To start writing the code for the Set-Speed Manager, you need to create a new python file under `/driver_set_speed/driver_set_speed/`. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
 
 We'll be using the concepts of [Object Oriented Programming](https://www.geeksforgeeks.org/python/python-oops-concepts/) (OOP) to create an object that contains all the functionality of our Set-Speed Manager. In short, that means defining a class with all the necessary attributes and methods.
 

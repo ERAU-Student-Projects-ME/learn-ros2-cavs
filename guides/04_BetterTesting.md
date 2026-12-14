@@ -6,7 +6,7 @@ In our case, an efficient fixture to make would be one that provides us a fresh 
 
 ```python
 import pytest
-from set_speed_manager.manager import SetSpeedManager
+from driver_set_speed.manager import SetSpeedManager
 
 @pytest.fixture
 def speed_setpoint():
@@ -23,7 +23,7 @@ When multiple tests differ only in their inputs or expected results, they can be
 
 ```python
 import pytest
-from set_speed_manager.manager import SetSpeedManager
+from driver_set_speed.manager import SetSpeedManager
 
 @pytest.fixture
 def speed_setpoint():

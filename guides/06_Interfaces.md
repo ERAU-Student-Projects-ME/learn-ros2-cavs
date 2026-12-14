@@ -9,7 +9,7 @@ To register a publisher, we need to define the message type, topic name, and [Qu
 ```python
 import rclpy
 from rclpy.node import Node
-from set_speed_manager.manager import SetSpeedManager
+from driver_set_speed.manager import SetSpeedManager
 
 from std_msgs.msg import Int32
 
@@ -70,7 +70,7 @@ To register a service, we need to define the service type, service name, and cal
 ```python
 import rclpy
 from rclpy.node import Node
-from set_speed_manager.manager import SetSpeedManager
+from driver_set_speed.manager import SetSpeedManager
 
 from std_srvs.srv import Trigger
 
