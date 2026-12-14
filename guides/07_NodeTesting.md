@@ -5,7 +5,7 @@ Now that your software module is wrapped in a node, the new interface must be te
 Build and source your workspace, then run your node.
 
 ```bash
-ros2 run set_speed_manager set_speed_node
+ros2 run driver_set_speed set_speed_node
 ```
 
 In a new terminal, publish data to the input topic of this node

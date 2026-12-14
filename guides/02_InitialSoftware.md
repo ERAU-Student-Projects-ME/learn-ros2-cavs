@@ -1,5 +1,5 @@
 # Initial Software
-To start writing the code for the Set-Speed Manager, you need to create a new python file under `/set_speed_manager/set_speed_manager/`. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
+To start writing the code for the Set-Speed Manager, you need to create a new python file under `/driver_set_speed/driver_set_speed/`. You can do this in VSCode by right clicking on that folder and hitting 'New File'.
 
 We'll be using the concepts of [Object Oriented Programming](https://www.geeksforgeeks.org/python/python-oops-concepts/) (OOP) to create an object that contains all the functionality of our Set-Speed Manager. In short, that means defining a class with all the necessary attributes and methods.
 
@@ -12,10 +12,10 @@ Below is an example of an incomplete `SetSpeedManager` class. It initializes the
 class SetSpeedManager:
     def __init__(self):
         # Initialize the set speed as 0 m/s
-        self.set_speed = 0
+        self.speed_mph = 0
     
-    def get_set_speed(self):
-        return self.set_speed
+    def get_speed(self):
+        return self.speed_mph
 ```
 > **Note:** Methods can be added and removed as needed, however, the `__init__` method is mandatory. The first input to all methods is a "self-reference" to the object itself. 
 
@@ -29,9 +29,9 @@ The `SetSpeedManager` stores the data it needs to manage the current set speed.
 
 | Attribute | Description |
 |-----------|-------------|
-| `set_speed` | The currently stored set speed. |
-| `minimum_speed` | The lowest speed that can be set. |
-| `maximum_speed` | The highest speed that can be set. |
+| `speed_mph` | The currently stored set speed. |
+| `minimum_speed_mph` | The lowest speed that can be set. |
+| `maximum_speed_mph` | The highest speed that can be set. |
 
 ### Methods
 
@@ -40,7 +40,7 @@ The `SetSpeedManager` exposes methods that allow other parts of the application 
 | Method | Description |
 |--------|-------------|
 | `__init__()` | Creates a new `SetSpeedManager` object and initializes its attributes. |
-| `set_speed(speed)` | Updates the stored set speed after validating the value. |
+| `update_speed(speed)` | Updates the stored set speed after validating the value. |
 | `get_speed()` | Returns the current set speed. |
 | `increment_speed()` | Increases the set speed by one increment. |
 | `decrement_speed()` | Decreases the set speed by one increment. |
